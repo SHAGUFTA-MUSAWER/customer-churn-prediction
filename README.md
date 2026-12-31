@@ -10,7 +10,7 @@ Customer acquisition is often more expensive than retention. A churn-risk model 
 
 This project uses the IBM Telco Customer Churn sample dataset. The training script downloads the public CSV from IBM's sample-data repository on first run:
 
-- Source: [IBM Telco Customer Churn](https://github.com/IBM/ telco-customer-churn-on-icp4d) (see the direct CSV URL in `src/data.py`)
+- Source: [IBM Telco Customer Churn](https://github.com/IBM/telco-customer-churn-on-icp4d) (see the direct CSV URL in `src/data.py`)
 - Target: `Churn` (Yes/No)
 - Each row represents a customer and columns describe services, account tenure, billing, and customer attributes.
 
